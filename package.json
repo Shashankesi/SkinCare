@@ -1,0 +1,10 @@
+{
+  "name": "skin-care-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd vite-project && npm run dev",
+    "build": "cd vite-project && npm ci && npm run build",
+    "preview": "cd vite-project && npm run preview"
+  }
+}
